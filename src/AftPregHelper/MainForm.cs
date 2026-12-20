@@ -351,7 +351,7 @@ public sealed class MainForm : Form
     {
         if (statusLabel.InvokeRequired)
         {
-            statusLabel.Invoke(() => SetStatus(text, color));
+            statusLabel.Invoke((Action)(() => SetStatus(text, color)));
             return;
         }
         statusLabel.Text = text;
